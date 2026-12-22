@@ -1,0 +1,160 @@
+{
+  "courses": [
+    {
+      "type": "section",
+      "title": "Учебный курс",
+      "children": [
+        {
+          "type": "section",
+          "title": "Введение",
+          "children": [
+            {
+              "type": "material",
+              "title": "Цели и задачи курса",
+              "duration": 15
+            },
+            {
+              "type": "material",
+              "title": "Как устроен учебный курс",
+              "duration": 10
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Основы языка C#",
+          "children": [
+            {
+              "type": "section",
+              "title": "Синтаксис и типы данных",
+              "children": [
+                {
+                  "type": "material",
+                  "title": "Переменные и типы",
+                  "duration": 40
+                },
+                {
+                  "type": "material",
+                  "title": "Операторы и выражения",
+                  "duration": 35
+                },
+                {
+                  "type": "material",
+                  "title": "Практика: калькулятор",
+                  "duration": 50
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "Управляющие конструкции",
+              "children": [
+                {
+                  "type": "material",
+                  "title": "Условия и циклы",
+                  "duration": 45
+                },
+                {
+                  "type": "material",
+                  "title": "Обработка исключений",
+                  "duration": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Объектно-ориентированное программирование",
+          "children": [
+            {
+              "type": "material",
+              "title": "Классы и объекты",
+              "duration": 60
+            },
+            {
+              "type": "material",
+              "title": "Наследование и полиморфизм",
+              "duration": 55
+            },
+            {
+              "type": "section",
+              "title": "Паттерны проектирования",
+              "children": [
+                {
+                  "type": "material",
+                  "title": "Компоновщик (Composite)",
+                  "duration": 40
+                },
+                {
+                  "type": "material",
+                  "title": "Заместитель (Proxy)",
+                  "duration": 35
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "Итоговая аттестация",
+          "children": [
+            {
+              "type": "material",
+              "title": "Подготовка к зачёту",
+              "duration": 30
+            },
+            {
+              "type": "material",
+              "title": "Итоговый тест",
+              "duration": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "title": "Веб-разработка",
+      "children": [
+        {
+          "type": "section",
+          "title": "HTML и CSS",
+          "children": [
+            {
+              "type": "material",
+              "title": "Структура HTML-документа",
+              "duration": 25
+            },
+            {
+              "type": "material",
+              "title": "Современный CSS",
+              "duration": 40
+            },
+            {
+              "type": "material",
+              "title": "Адаптивная вёрстка",
+              "duration": 35
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "title": "JavaScript",
+          "children": [
+            {
+              "type": "material",
+              "title": "Основы синтаксиса",
+              "duration": 30
+            },
+            {
+              "type": "material",
+              "title": "DOM и события",
+              "duration": 45
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

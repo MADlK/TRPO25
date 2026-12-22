@@ -1,0 +1,66 @@
+<Page x:Class="TRPO25_9v.Pages.EditorPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="Transparent">
+    <ScrollViewer x:Name="EditorScroll"
+                  HorizontalScrollBarVisibility="Disabled"
+                  VerticalScrollBarVisibility="Auto">
+        <StackPanel>
+            <TextBlock x:Name="EditorHeader"
+                       FontSize="20"
+                       FontWeight="SemiBold"
+                       TextWrapping="Wrap" />
+
+            <TextBlock x:Name="EditorHint"
+                       Margin="0,6,0,0"
+                       Foreground="gray"
+                       TextWrapping="Wrap"
+                       Visibility="Collapsed" />
+
+            <TextBlock Margin="0,18,0,6"
+                       FontSize="13"
+                       FontWeight="SemiBold"
+                       Foreground="#344054"
+                       Text="Название" />
+            <TextBox x:Name="EditorTitleBox"
+                     TextChanged="EditorInput_TextChanged"
+                     KeyDown="EditorInput_KeyDown" />
+
+            <StackPanel x:Name="EditorDurationPanel"
+                        Margin="0,14,0,0">
+                <TextBlock Margin="0,0,0,6"
+                           FontSize="13"
+                           FontWeight="SemiBold"
+                           Foreground="#344054"
+                           Text="Длительность, мин" />
+                <TextBox x:Name="EditorDurationBox"
+                         TextChanged="EditorInput_TextChanged"
+                         KeyDown="EditorInput_KeyDown" />
+            </StackPanel>
+
+            <Border x:Name="EditorErrorPanel"
+                    Margin="0,14,0,0"
+                    Padding="10"
+                    Background="#FDECEA"
+                    CornerRadius="6"
+                    Visibility="Collapsed">
+                <TextBlock x:Name="EditorErrorText"
+                           Foreground="#B71C1C"
+                           TextWrapping="Wrap" />
+            </Border>
+
+            <StackPanel Margin="0,20,0,0"
+                        HorizontalAlignment="Right"
+                        Orientation="Horizontal">
+                <Button Content="Отмена"
+                        Click="EditorCancel_Click"
+                        Style="{StaticResource SecondaryButtonStyle}" />
+
+                <Button Content="Сохранить"
+                        Margin="8,0,0,0"
+                        Click="EditorSave_Click"
+                        Style="{StaticResource SecondaryButtonStyle}" />
+            </StackPanel>
+        </StackPanel>
+    </ScrollViewer>
+</Page>
